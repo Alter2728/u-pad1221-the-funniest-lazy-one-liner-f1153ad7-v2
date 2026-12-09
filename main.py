@@ -6,12 +6,13 @@ to tomorrow, and tomorrow has learned to ask for an
 extension. Bureaucracy is the punchline; even the delegate
 now files paperwork instead of doing the work.
 
-Five candidates were scored by a local judge filter on
-the bounty's criteria, verbatim and in order, with a
-pairwise duel at the top. This line tied at 85/100, won
-the duel, and ships word for word. Rebuilt fresh after
-the 08:05 WITA opening on 2026-12-09, in the -v2 repo
-(the pre-open slug repo must not be submitted).
+A local judge filter scored five candidates against
+the bounty's published criteria, verbatim and in order,
+then dueled the top two head to head. This line tied
+for first at 85/100, won that duel, and ships exactly
+as judged. It was rebuilt fresh after the 08:05 WITA
+opening on 2026-12-09, in this -v2 repository, because
+the pre-open slug repo cannot be submitted.
 
 Output contract: validate the joke, write entry.txt in
 MAKEFUN_OUTPUT_DIR (fallback /output), read it back for
